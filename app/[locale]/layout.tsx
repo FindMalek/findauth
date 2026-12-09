@@ -13,6 +13,7 @@ import { siteConfig } from "@/config/site"
 import { cn } from "@/lib/utils"
 
 import { Analytics } from "@/components/layout/analytics"
+import { Glitchtip } from "@/components/layout/glitchtip"
 import { Header } from "@/components/layout/header"
 import { LayoutWrapper } from "@/components/layout/layout-wrapper"
 import { TailwindIndicator } from "@/components/layout/tailwind-indicator"
@@ -125,6 +126,7 @@ export default function RootLayout({
           <Header />
           {children}
           <Analytics />
+          <Glitchtip />
           <Toaster />
           <TailwindIndicator />
         </LayoutWrapper>
